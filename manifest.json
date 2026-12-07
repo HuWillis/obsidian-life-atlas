@@ -1,9 +1,9 @@
 {
   "id": "life-atlas-workbench",
   "name": "Life Atlas 人生地图",
-  "version": "1.5.0",
+  "version": "1.8.0",
   "minAppVersion": "1.6.0",
-  "description": "工作、生活与学习的本地工作台。按项目与月份管理原始报销单据。",
+  "description": "工作、生活与学习的本地工作台，含面试技术路线、专题题库与原文解析导航。",
   "author": "Life Atlas",
   "isDesktopOnly": true
 }

@@ -1,11 +1,12 @@
 {
   "name": "obsidian-life-atlas",
-  "version": "1.5.0",
+  "version": "1.8.0",
   "private": true,
   "description": "Obsidian 工作、生活与学习的本地笔记工作台",
   "scripts": {
     "build": "node build.js",
-    "test": "node --test tests/*.test.js"
+    "test": "node --test tests/*.test.js",
+    "test:interview-vault": "node --test tests/interview-vault.integration.js"
   },
   "engines": {
     "node": ">=20.19.0"
